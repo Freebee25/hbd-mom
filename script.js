@@ -278,3 +278,122 @@ y:.6
 });
 
 });
+
+/*=========================================
+ FIREWORKS
+=========================================*/
+
+
+const fireworkContainer =
+document.getElementById("firework-container");
+
+
+
+function createFirework(x,y){
+
+
+    const colors=[
+
+        "#ff4d8d",
+        "#ffd700",
+        "#00e5ff",
+        "#7cff6b",
+        "#ffffff"
+
+    ];
+
+
+    for(let i=0;i<50;i++){
+
+
+        const particle=document.createElement("span");
+
+
+        particle.className="firework-particle";
+
+
+        particle.style.left=x+"px";
+
+        particle.style.top=y+"px";
+
+
+        particle.style.background=
+        colors[Math.floor(Math.random()*colors.length)];
+
+
+
+        const angle=Math.random()*Math.PI*2;
+
+
+        const distance=
+        Math.random()*120+50;
+
+
+
+        particle.style.setProperty(
+            "--x",
+            Math.cos(angle)*distance+"px"
+        );
+
+
+        particle.style.setProperty(
+            "--y",
+            Math.sin(angle)*distance+"px"
+        );
+
+
+
+        fireworkContainer.appendChild(particle);
+
+
+
+        setTimeout(()=>{
+
+            particle.remove();
+
+        },1500);
+
+
+    }
+
+
+}
+
+
+
+/*=========================================
+ CONTINUOUS FIREWORKS
+=========================================*/
+
+
+function startContinuousFireworks(){
+
+
+    setInterval(()=>{
+
+
+        const x =
+        Math.random() * window.innerWidth;
+
+
+        const y =
+        Math.random() * (window.innerHeight * 0.6);
+
+
+
+        createFirework(x,y);
+
+
+
+    },1200);
+
+
+}
+
+window.addEventListener("load",()=>{
+
+
+    startContinuousFireworks();
+
+
+});

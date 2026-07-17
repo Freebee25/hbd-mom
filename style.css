@@ -43,9 +43,7 @@ BACKGROUND
 
     z-index:-10;
 
-    background:
-
-    radial-gradient(circle at top,#2c355e,#111827 70%);
+    background:#dbeafe;
 
 }
 
@@ -67,7 +65,7 @@ BINTANG
 
     background-size:45px 45px;
 
-    opacity:.35;
+    opacity:.8;
 
     animation:twinkle 4s infinite alternate;
 
@@ -93,7 +91,7 @@ BINTANG
 BULAN
 =================================== */
 
-.moon{
+/* .moon{
 
     position:absolute;
 
@@ -117,7 +115,7 @@ BULAN
 
     0 0 120px rgba(255,255,180,.5);
 
-}
+} */
 
 /* ===================================
 SECTION
@@ -147,7 +145,7 @@ OPENING
 
     text-align:center;
 
-    color:white;
+    color:rgb(37, 37, 37);
 
 }
 
@@ -768,5 +766,47 @@ rotate(360deg);
 opacity:0;
 
 }
+
+}
+
+/* ==============================
+ FIREWORKS
+============================== */
+
+.firework-particle{
+
+    position:fixed;
+
+    width:6px;
+
+    height:6px;
+
+    border-radius:50%;
+
+    pointer-events:none;
+
+    animation:explode 1.5s ease-out forwards;
+
+}
+
+
+@keyframes explode{
+
+    from{
+
+        transform:translate(0,0);
+
+        opacity:1;
+
+    }
+
+
+    to{
+
+        transform:translate(var(--x), var(--y));
+
+        opacity:0;
+
+    }
 
 }
