@@ -1,0 +1,772 @@
+/* ===================================
+   GOOGLE FONT
+=================================== */
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ===================================
+RESET
+=================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    overflow-x:hidden;
+
+    background:#fdeff5;
+
+    color:#4b3d3d;
+
+}
+
+/* ===================================
+BACKGROUND
+=================================== */
+
+.background{
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    z-index:-10;
+
+    background:
+
+    radial-gradient(circle at top,#2c355e,#111827 70%);
+
+}
+
+/* ===================================
+BINTANG
+=================================== */
+
+.stars{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    background-image:
+
+    radial-gradient(white 1px, transparent 1px);
+
+    background-size:45px 45px;
+
+    opacity:.35;
+
+    animation:twinkle 4s infinite alternate;
+
+}
+
+@keyframes twinkle{
+
+    from{
+
+        opacity:.2;
+
+    }
+
+    to{
+
+        opacity:.65;
+
+    }
+
+}
+
+/* ===================================
+BULAN
+=================================== */
+
+.moon{
+
+    position:absolute;
+
+    top:70px;
+
+    right:90px;
+
+    width:140px;
+
+    height:140px;
+
+    border-radius:50%;
+
+    background:#fff7d6;
+
+    box-shadow:
+
+    0 0 20px #fff,
+
+    0 0 60px #fff9b8,
+
+    0 0 120px rgba(255,255,180,.5);
+
+}
+
+/* ===================================
+SECTION
+=================================== */
+
+section{
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    flex-direction:column;
+
+    padding:50px 20px;
+
+}
+
+/* ===================================
+OPENING
+=================================== */
+
+#opening{
+
+    text-align:center;
+
+    color:white;
+
+}
+
+#opening h2{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:68px;
+
+    margin-bottom:20px;
+
+}
+
+#opening p{
+
+    font-size:22px;
+
+    opacity:.9;
+
+}
+
+/* ===================================
+ENVELOPE SECTION
+=================================== */
+
+#envelope-section{
+
+    gap:40px;
+
+}
+
+/* ===================================
+ENVELOPE
+=================================== */
+
+.envelope{
+
+    position:relative;
+
+    width:330px;
+
+    height:220px;
+
+    cursor:pointer;
+
+    transition:.5s;
+
+    filter:drop-shadow(0 20px 35px rgba(0,0,0,.35));
+
+}
+
+.envelope:hover{
+
+    transform:translateY(-15px);
+
+}
+
+/* bawah */
+
+.bottom{
+
+    position:absolute;
+
+    bottom:0;
+
+    width:100%;
+
+    height:100%;
+
+    background:#f7c6d9;
+
+    border-radius:0 0 12px 12px;
+
+}
+
+/* kiri */
+
+.left{
+
+    position:absolute;
+
+    border-top:110px solid transparent;
+
+    border-bottom:110px solid transparent;
+
+    border-left:165px solid #f4b7ce;
+
+}
+
+/* kanan */
+
+.right{
+
+    position:absolute;
+
+    right:0;
+
+    border-top:110px solid transparent;
+
+    border-bottom:110px solid transparent;
+
+    border-right:165px solid #efadc6;
+
+}
+
+/* tutup */
+
+.top{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    background:#ffcfe0;
+
+    clip-path:polygon(0 0,50% 55%,100% 0);
+
+    transform-origin:top;
+
+    transition:1s;
+
+    z-index:20;
+
+}
+
+/* surat */
+
+.letter{
+
+    position:absolute;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    bottom:10px;
+
+    width:90%;
+
+    height:190px;
+
+    background:white;
+
+    border-radius:8px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    transition:1s;
+
+    z-index:5;
+
+}
+
+.letter i{
+
+    font-size:55px;
+
+    color:#ff4d8d;
+
+}
+
+/* ===================================
+BUTTON
+=================================== */
+
+button{
+
+    padding:16px 35px;
+
+    border:none;
+
+    border-radius:40px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    background:linear-gradient(45deg,#ff77b7,#ff4d8d);
+
+    color:white;
+
+    transition:.4s;
+
+    font-weight:600;
+
+    box-shadow:
+
+    0 10px 25px rgba(255,80,150,.35);
+
+}
+
+button:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:
+
+    0 15px 35px rgba(255,80,150,.55);
+
+}
+
+/* ===================================
+LETTER
+=================================== */
+
+#letter-section{
+
+    display:none;
+
+}
+
+.paper{
+
+    width:80%;
+
+    max-width:900px;
+
+    background:#fffdf8;
+
+    padding:70px;
+
+    border-radius:15px;
+
+    box-shadow:
+
+    0 20px 60px rgba(0,0,0,.2);
+
+    position:relative;
+
+}
+
+.paper::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:15px;
+
+    border:2px dashed #f8bfd5;
+
+    border-radius:10px;
+
+}
+
+.paper h1{
+
+    text-align:center;
+
+    font-size:58px;
+
+    margin-bottom:50px;
+
+    color:#ff5f96;
+
+    font-family:'Great Vibes',cursive;
+
+}
+
+#typingText{
+
+    line-height:2.1;
+
+    font-size:20px;
+
+}
+
+.signature{
+
+    margin-top:60px;
+
+    text-align:right;
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:42px;
+
+    color:#ff5f96;
+
+}
+
+/* ===================================
+GALLERY
+=================================== */
+
+#gallery{
+
+    display:none;
+
+    background:#fff7fb;
+
+}
+
+#gallery h2{
+
+    font-size:55px;
+
+    font-family:'Great Vibes',cursive;
+
+    color:#ff4f8c;
+
+    margin-bottom:60px;
+
+}
+
+.photos{
+
+    display:flex;
+
+    gap:50px;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+}
+
+.photo{
+
+    width:320px;
+
+    background:white;
+
+    padding:18px;
+
+    border-radius:8px;
+
+    transform:rotate(-3deg);
+
+    transition:.5s;
+
+    box-shadow:
+
+    0 15px 35px rgba(0,0,0,.15);
+
+}
+
+.photo:nth-child(2){
+
+    transform:rotate(4deg);
+
+}
+
+.photo:hover{
+
+    transform:scale(1.08) rotate(0);
+
+}
+
+.photo img{
+
+    width:100%;
+
+    display:block;
+
+    border-radius:5px;
+
+}
+
+/* ===================================
+ENDING
+=================================== */
+
+#ending{
+
+    display:none;
+
+    text-align:center;
+
+    color:white;
+
+}
+
+#ending h1{
+
+    font-size:70px;
+
+    margin-bottom:20px;
+
+    font-family:'Great Vibes',cursive;
+
+}
+
+#ending h2{
+
+    font-size:40px;
+
+    margin-bottom:20px;
+
+}
+
+#ending p{
+
+    font-size:22px;
+
+    margin-bottom:40px;
+
+}
+
+/* ===================================
+MUSIC BUTTON
+=================================== */
+
+#musicBtn{
+
+    position:fixed;
+
+    right:30px;
+
+    bottom:30px;
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:50%;
+
+    z-index:999;
+
+    font-size:22px;
+
+}
+
+/* ===================================
+RESPONSIVE
+=================================== */
+
+@media(max-width:768px){
+
+#opening h2{
+
+font-size:48px;
+
+}
+
+.paper{
+
+padding:35px;
+
+width:95%;
+
+}
+
+.paper h1{
+
+font-size:40px;
+
+}
+
+#typingText{
+
+font-size:17px;
+
+}
+
+.envelope{
+
+transform:scale(.8);
+
+}
+
+.photos{
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+}
+
+.letter{
+
+transition:1s;
+
+}
+
+.top{
+
+transition:1s;
+
+}
+
+.envelope{
+
+transition:1s;
+
+}
+
+/*======================================
+LIGHTBOX
+======================================*/
+
+#lightbox{
+
+position:fixed;
+
+left:0;
+top:0;
+
+width:100%;
+height:100%;
+
+background:rgba(0,0,0,.85);
+
+display:none;
+
+justify-content:center;
+
+align-items:center;
+
+z-index:9999;
+
+animation:fade .4s;
+
+}
+
+#lightbox img{
+
+max-width:85%;
+
+max-height:85%;
+
+border-radius:15px;
+
+box-shadow:0 0 40px rgba(255,255,255,.4);
+
+}
+
+#closeLightbox{
+
+position:absolute;
+
+top:25px;
+
+right:40px;
+
+font-size:45px;
+
+cursor:pointer;
+
+color:white;
+
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+}
+
+to{
+
+opacity:1;
+
+}
+
+}
+
+/*======================================
+HEART
+======================================*/
+
+.heart{
+
+position:fixed;
+
+bottom:-50px;
+
+z-index:999;
+
+animation:heartUp linear forwards;
+
+pointer-events:none;
+
+}
+
+@keyframes heartUp{
+
+0%{
+
+transform:
+
+translateY(0)
+
+scale(.5)
+
+rotate(0deg);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:
+
+translateY(-120vh)
+
+scale(1.6)
+
+rotate(360deg);
+
+opacity:0;
+
+}
+
+}
